@@ -6,7 +6,7 @@ I build models for things that are hard to predict or control: power grids, batt
 
 ⚡ **[weather-driven-outage-risk-forecasting](https://github.com/lishuangyi/weather-driven-outage-risk-forecasting)**<br>
 Will the power go out in the next 48 hours? Weather forecasts, radar and outage history go in, and a risk estimate for AI data centers comes out. It began as a team entry to Huawei Tech Arena 2026 (3rd place 🥉).<br>
-*What surprised me:* "nothing will change" is a tough forecast to beat. XGBoost alone barely managed it on the 48-hour task. Blending it with a GRU network made the difference.
+*What surprised me:* "nothing will change" is a tough forecast to beat. On the 48-hour task, XGBoost alone couldn't clearly beat it. An ensemble with a GRU network did.
 
 🔋 **[bess-da-arbitrage](https://github.com/lishuangyi/bess-da-arbitrage)**<br>
 A battery trading on the German power markets, replayed second by second over 1,413 days. The optimizer only sees one day at a time, so it empties the battery almost every night. I added a reinforcement learning layer that decides how much to keep.<br>
