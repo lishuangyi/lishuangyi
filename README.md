@@ -12,6 +12,10 @@ Will the power go out in the next 48 hours? Weather forecasts, radar and outage 
 A battery trading on the German power markets, replayed second by second over 1,413 days. The optimizer only sees one day at a time, so it empties the battery almost every night. I added a reinforcement learning layer that decides how much to keep.<br>
 *What surprised me:* the layer earns €35–38 more per day than the optimizer alone, but always keeping 1 MWh earns another €11–13 on top.
 
+🤖 **[bess-dispatch-copilot](https://github.com/lishuangyi/bess-dispatch-copilot)**<br>
+A small language model on a 6 GB GPU, put in charge of a simulated grid battery. It picks the strategy and explains why. Ordinary code does the maths and can veto it. Over 546 replayed days with 36 injected faults, no unsafe action got through. It earned about as much as a few simple rules, not more.<br>
+*What surprised me:* the model read outage notices better than my rules did, but its mistakes were worse. When unsure, the rules ask a person. The model often just carried on, so it isn't allowed to act on messages alone.
+
 #### Also in the workshop
 
 🚗 Teaching a pretrained driving model with reinforcement learning in the CARLA simulator. It hit fewer things, but also finished less of its route.
