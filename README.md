@@ -13,8 +13,8 @@ A battery trading on the German power markets, replayed second by second over 1,
 *What surprised me:* the layer earns €35–38 more per day than the optimizer alone, but always keeping 1 MWh earns another €11–13 on top.
 
 🤖 **[bess-dispatch-copilot](https://github.com/lishuangyi/bess-dispatch-copilot)**<br>
-A small language model on a 6 GB GPU, put in charge of a simulated grid battery. It picks the strategy and explains why. Ordinary code does the maths and can veto it. Over 546 replayed days with 36 injected faults, no unsafe action got through. It earned about as much as a few simple rules, not more.<br>
-*What surprised me:* the model read outage notices better than my rules did, but its mistakes were worse. When unsure, the rules ask a person. The model often just carried on, so it isn't allowed to act on messages alone.
+A small language model on a 6 GB GPU, put in charge of a simulated grid battery. It picks the strategy and explains why. Ordinary code does the maths and can veto it. Over 546 replayed days with 36 injected faults, no unsafe action got through. On its own it earned about the same as repeating one fixed strategy. With a few simple rules advising it, it kept up with those rules, but didn't clearly beat them.<br>
+*What surprised me:* the model read outage notices better than my rules did, but its mistakes were worse. When unsure, the rules ask a person. When the model got one wrong, it usually just carried on. So it doesn't get to act on messages.
 
 #### Also in the workshop
 
